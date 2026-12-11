@@ -1,5 +1,5 @@
 <!-- header:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Matheus Passos, Desenvolvedor Full Stack. Java, Spring Boot, TypeScript, React, Next.js. 184 commits em 17 repositórios." src="assets/header-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Matheus Passos, Desenvolvedor Full Stack. Java, Spring Boot, TypeScript, React, Next.js. 186 commits em 17 repositórios." src="assets/header-light.svg" width="100%"></picture>
 <!-- header:end -->
 
 Olá! Sou o Matheus, desenvolvedor full stack. No back-end construo APIs com **Java e Spring Boot** e com **Node.js, Fastify e Prisma**; no front-end, interfaces com **React, Next.js e TypeScript**. Hoje contribuo com o front-end e a API da **LocBeauty**, uma plataforma de gestão de locação de equipamentos, mantenho templates full stack para sistemas de gestão e sigo praticando com desafios de back-end, projetos em equipe e um pouco de hardware com Arduino.
@@ -13,7 +13,7 @@ Olá! Sou o Matheus, desenvolvedor full stack. No back-end construo APIs com **J
 ## Linha do tempo de commits
 
 <!-- timeline:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img alt="Linha do tempo com 184 commits em 17 repositórios, de agosto 2025 a dezembro 2026. Os números de cada repositório estão na tabela abaixo." src="assets/timeline-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img alt="Linha do tempo com 186 commits em 17 repositórios, de agosto 2025 a dezembro 2026. Os números de cada repositório estão na tabela abaixo." src="assets/timeline-light.svg" width="100%"></picture>
 <!-- timeline:end -->
 
 ## Stack
@@ -27,12 +27,12 @@ Olá! Sou o Matheus, desenvolvedor full stack. No back-end construo APIs com **J
 <!-- repos:start -->
 | Projeto | Sobre | Commits |
 | :-- | :-- | --: |
+| [**PoolControl**](https://github.com/matheusppassos/poolcontrol) | Controle de entrada e saída da piscina do condomínio, respeitando a capacidade máxima.<br>`Java` | **3**<br><sub>último:&nbsp;dez&nbsp;2026</sub> |
 | [**LocBeauty**](https://github.com/locbeauty/locbeauty-front)<br><sub>em equipe · locbeauty</sub> | Plataforma de gestão para locação de equipamentos: agendamentos, filiais, clientes, rotas, metas e dashboards.<br>`TypeScript` `Next.js` `React` `Tailwind CSS` `TanStack Query` | **47**&nbsp;de&nbsp;523<br><sub>último:&nbsp;nov&nbsp;2026</sub> |
 | **LocBeauty API**<br><sub>privado</sub> | API da plataforma de locação de equipamentos: agendamentos, clientes, filiais, rotas e metas, com login JWT.<br>`TypeScript` `Node.js` `Fastify` `Prisma` `PostgreSQL` `Docker` `Vitest` | **36**&nbsp;de&nbsp;341<br><sub>último:&nbsp;set&nbsp;2026</sub> |
 | [**LocalTuristico**](https://github.com/matheusppassos/LocalTuristico) | Sem descrição.<br>`HTML` | **1**<br><sub>último:&nbsp;set&nbsp;2026</sub> |
 | **Template API**<br><sub>privado</sub> | API base para sistemas de gestão, com agenda, clientes, financeiro, rotas, metas e acesso por filial.<br>`TypeScript` `Node.js` `Fastify` `Prisma` `PostgreSQL` `Docker` `Vitest` | **28**<br><sub>último:&nbsp;set&nbsp;2026</sub> |
 | **Template Web**<br><sub>privado</sub> | Front-end base para sistemas de gestão: painel, agenda, clientes, equipamentos, financeiro, rotas e metas.<br>`TypeScript` `Next.js` `React` `Tailwind CSS` `TanStack Query` | **27**<br><sub>último:&nbsp;set&nbsp;2026</sub> |
-| [**PoolControl**](https://github.com/matheusppassos/poolcontrol) | Controle de entrada e saída da piscina do condomínio, respeitando a capacidade máxima.<br>`Java` | **1**<br><sub>último:&nbsp;set&nbsp;2026</sub> |
 | [**Alerta de Deslizamento**](https://github.com/matheusppassos/Alerta-Deslizamento) | Protótipo com Arduino: o sensor detecta movimento do solo, dispara o alarme e aciona a bomba d'água.<br>`C++` `Arduino` `PlatformIO` | **1**<br><sub>último:&nbsp;mai&nbsp;2026</sub> |
 | [**TicketAPI**](https://github.com/matheusppassos/TicketAPI) | API REST de chamados com prioridade e status, validação, persistência JPA e documentação OpenAPI.<br>`Java` `Spring Boot` `Spring Data JPA` `H2` `OpenAPI` `Maven` | **1**<br><sub>último:&nbsp;mar&nbsp;2026</sub> |
 | [**Stoki**](https://github.com/Rhauan178/Stoki)<br><sub>em equipe · Rhauan178</sub> | Gestão de restaurantes e bares: mesas, pedidos e estoque de ingredientes com baixa automática.<br>`Java` `Spring Boot` `JavaFX` `React` `JavaScript` `Maven` | **18**&nbsp;de&nbsp;39<br><sub>último:&nbsp;mar&nbsp;2026</sub> |
@@ -45,5 +45,5 @@ Olá! Sou o Matheus, desenvolvedor full stack. No back-end construo APIs com **J
 | [**Stoki (protótipo)**](https://github.com/matheusppassos/Stoki) | Primeira versão do Stoki, com as telas desktop do restaurante em JavaFX.<br>`Java` `JavaFX` | **5**<br><sub>último:&nbsp;out&nbsp;2025</sub> |
 | [**Game Java**](https://github.com/matheusppassos/Game-Java) | Minijogo de batalha por turnos entre avatares.<br>`Java` | **2**<br><sub>último:&nbsp;ago&nbsp;2025</sub> |
 
-<sub>184 commits meus em 17 repositórios (3 privados, sem link), somando todos os branches. Atualizado automaticamente em 9 dez 2026.</sub>
+<sub>186 commits meus em 17 repositórios (3 privados, sem link), somando todos os branches. Atualizado automaticamente em 10 dez 2026.</sub>
 <!-- repos:end -->

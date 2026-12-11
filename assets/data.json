@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "repos": [
   {
    "full": "locbeauty/locbeauty-fastify",
@@ -162,12 +162,14 @@
    "full": "matheusppassos/poolcontrol",
    "url": "https://github.com/matheusppassos/poolcontrol",
    "private": false,
-   "description": "",
-   "language": "Java",
+   "description": "Sistema de controle de acesso à piscina do condomínio (Java + front-end web)",
+   "language": "JavaScript",
    "commits": [
-    "2026-09-28"
+    "2026-09-28",
+    "2026-12-10",
+    "2026-12-10"
    ],
-   "total": 1
+   "total": 3
   },
   {
    "full": "matheusppassos/Stoki",
